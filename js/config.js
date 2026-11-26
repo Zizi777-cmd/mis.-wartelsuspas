@@ -4,5 +4,6 @@
  * URL ini BUKAN rahasia: keamanan dijaga login + token sesi + cek peran di server.
  */
 window.APP_CONFIG = {
-  GAS_URL: 'https://script.google.com/macros/s/AKfycbydrsRQzFrLRGUdGcz-lUg9U_RCHs9ea2SwUXyQehJfrl5DaZh2970kJIbX5L8V0z4B/exec'
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbyWh4sSsnw3q605AfARxG9YwyOFUnQl8RsyKEGgE8ODX_zYu6RRvuA60d71UCAzV9Hz/exec
+'
 };
